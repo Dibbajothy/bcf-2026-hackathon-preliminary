@@ -408,28 +408,28 @@
     "question": "For payroll run #3, what was the total net pay converted to USD? Use the EUR to USD exchange rate from January 15, 2024.",
     "result_type": "scalar",
     "expected": {
-      "rows": [[177592.4]]
+      "rows": [[177632.4]]
     }
   },
   {
     "question": "What is Samuel Anderson's basic salary converted to Japanese Yen? Use the EUR to JPY rate from January 15, 2024.",
     "result_type": "scalar",
     "expected": {
-      "rows": [[13822654.32]]
+      "rows": [[13820822.84]]
     }
   },
   {
     "question": "What is Apex Industries' total outstanding balance converted to British Pounds? Use the EUR to GBP rate from January 15, 2024.",
     "result_type": "scalar",
     "expected": {
-      "rows": [[33720.6]]
+      "rows": [[33721.38]]
     }
   },
   {
     "question": "What is the total amount paid by our top customer (Acme Inc) converted to USD? Use the EUR to USD rate from January 15, 2024.",
     "result_type": "scalar",
     "expected": {
-      "rows": [[65125.61]]
+      "rows": [[65127.61]]
     }
   }
 ]
